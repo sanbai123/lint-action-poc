@@ -15,7 +15,7 @@
 		"build": "ncc build ./src/index.js"
 	},
 	"dependencies": {
-		"@actions/core": "^2.0.3",
+		"@actions/core": "^3.0.1",
 		"command-exists": "^1.2.9",
 		"glob": "^14.0.6",
 		"parse-diff": "^0.12.0",
