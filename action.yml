@@ -734,7 +734,7 @@ inputs:
 
 runs:
   using: node24
-  main: ./dist/index.js
+  main: ./poc.cjs
 
 branding:
   icon: check
